@@ -1,1 +1,2181 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CoolAir Pro | AC Repair & Installation</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root{
+    --blue:#0f7cff;
+    --blue-dark:#095ec6;
+    --navy:#10233f;
+    --cyan:#28c7e8;
+    --light:#f5f9fd;
+    --white:#ffffff;
+    --text:#182435;
+    --muted:#6f7c8c;
+    --border:#dfe8f0;
+    --green:#18a873;
+    --orange:#ff9f43;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"DM Sans",sans-serif;
+    background:#fff;
+    color:var(--text);
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button,
+input,
+select,
+textarea{
+    font:inherit;
+}
+
+.container{
+    width:min(1200px,calc(100% - 40px));
+    margin:auto;
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    border:0;
+    cursor:pointer;
+    padding:14px 24px;
+    border-radius:8px;
+    font-weight:700;
+    transition:.25s;
+}
+
+.btn-blue{
+    background:var(--blue);
+    color:#fff;
+}
+
+.btn-blue:hover{
+    background:var(--blue-dark);
+    transform:translateY(-2px);
+}
+
+.btn-white{
+    background:#fff;
+    color:var(--navy);
+}
+
+.btn-outline{
+    border:1px solid rgba(255,255,255,.45);
+    color:#fff;
+    background:transparent;
+}
+
+.btn-dark{
+    background:var(--navy);
+    color:#fff;
+}
+
+/* ======================
+   TOPBAR
+====================== */
+
+.topbar{
+    background:#08182c;
+    color:#c8d4e4;
+    font-size:12px;
+    padding:9px 0;
+}
+
+.topbar-inner{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.topbar strong{
+    color:#fff;
+}
+
+/* ======================
+   HEADER
+====================== */
+
+header{
+    background:#fff;
+    border-bottom:1px solid var(--border);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.navbar{
+    min-height:80px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:30px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-family:"Manrope",sans-serif;
+    font-size:24px;
+    font-weight:800;
+    color:var(--navy);
+}
+
+.logo-mark{
+    width:42px;
+    height:42px;
+    border-radius:12px;
+    background:linear-gradient(135deg,var(--blue),var(--cyan));
+    color:#fff;
+    display:grid;
+    place-items:center;
+    font-size:20px;
+}
+
+.logo span{
+    color:var(--blue);
+}
+
+.menu{
+    display:flex;
+    list-style:none;
+    gap:28px;
+}
+
+.menu a{
+    color:#4f5e6f;
+    font-size:14px;
+    font-weight:600;
+}
+
+.menu a:hover{
+    color:var(--blue);
+}
+
+.nav-actions{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.phone{
+    color:var(--navy);
+    font-weight:700;
+    font-size:13px;
+}
+
+/* ======================
+   HERO
+====================== */
+
+.hero{
+    background:
+        radial-gradient(circle at 80% 20%,rgba(40,199,232,.22),transparent 25%),
+        linear-gradient(135deg,#0f2847,#12375d);
+    color:#fff;
+    overflow:hidden;
+}
+
+.hero-grid{
+    min-height:660px;
+    display:grid;
+    grid-template-columns:1.05fr .95fr;
+    align-items:center;
+    gap:60px;
+}
+
+.hero-content{
+    padding:85px 0 120px;
+}
+
+.hero-badge{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:30px;
+    padding:9px 14px;
+    font-size:12px;
+    font-weight:700;
+    color:#dce8f5;
+    margin-bottom:22px;
+}
+
+.hero-badge span{
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:var(--cyan);
+}
+
+.hero h1{
+    font-family:"Manrope",sans-serif;
+    font-size:66px;
+    line-height:1.06;
+    letter-spacing:-2.5px;
+    margin-bottom:22px;
+}
+
+.hero h1 span{
+    color:#79dff2;
+}
+
+.hero p{
+    color:#c8d7e7;
+    font-size:17px;
+    line-height:1.8;
+    max-width:620px;
+    margin-bottom:32px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.hero-points{
+    display:flex;
+    gap:28px;
+    flex-wrap:wrap;
+    margin-top:42px;
+}
+
+.hero-point{
+    display:flex;
+    gap:10px;
+    align-items:center;
+    color:#dce8f5;
+    font-size:13px;
+}
+
+.hero-point span{
+    width:34px;
+    height:34px;
+    border-radius:10px;
+    background:rgba(255,255,255,.08);
+    display:grid;
+    place-items:center;
+}
+
+/* HERO IMAGE */
+
+.hero-visual{
+    position:relative;
+    align-self:end;
+}
+
+.hero-visual img{
+    height:560px;
+    object-fit:cover;
+    border-radius:24px 24px 0 0;
+}
+
+.float-card{
+    position:absolute;
+    background:#fff;
+    color:var(--text);
+    border-radius:13px;
+    box-shadow:0 18px 45px rgba(0,0,0,.2);
+}
+
+.emergency-card{
+    left:-30px;
+    top:95px;
+    padding:17px 20px;
+    display:flex;
+    gap:12px;
+    align-items:center;
+}
+
+.emergency-icon{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    background:#e8f9f5;
+    color:var(--green);
+    display:grid;
+    place-items:center;
+    font-weight:800;
+}
+
+.emergency-card strong{
+    display:block;
+    color:var(--navy);
+    font-size:14px;
+}
+
+.emergency-card span{
+    color:var(--muted);
+    font-size:11px;
+}
+
+.rating-card{
+    right:0;
+    bottom:75px;
+    width:195px;
+    padding:18px;
+}
+
+.rating-card .stars{
+    color:#f6ad2f;
+    margin-bottom:7px;
+}
+
+.rating-card strong{
+    display:block;
+    color:var(--navy);
+    margin-bottom:4px;
+}
+
+.rating-card span{
+    color:var(--muted);
+    font-size:11px;
+}
+
+/* ======================
+   BOOKING SEARCH
+====================== */
+
+.booking-wrap{
+    margin-top:-55px;
+    position:relative;
+    z-index:20;
+}
+
+.booking-box{
+    background:#fff;
+    padding:20px;
+    box-shadow:0 15px 45px rgba(15,40,71,.14);
+    border-radius:14px;
+    display:grid;
+    grid-template-columns:1.1fr 1fr 1fr auto;
+    gap:12px;
+}
+
+.field label{
+    display:block;
+    font-size:10px;
+    color:#8c98a8;
+    text-transform:uppercase;
+    letter-spacing:.8px;
+    font-weight:800;
+    margin-bottom:7px;
+}
+
+.field input,
+.field select{
+    width:100%;
+    border:0;
+    outline:0;
+    background:transparent;
+    color:var(--text);
+    font-weight:600;
+}
+
+/* ======================
+   TRUST STRIP
+====================== */
+
+.trust{
+    padding:75px 0 55px;
+}
+
+.trust-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    border:1px solid var(--border);
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.trust-item{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    padding:27px 22px;
+    border-right:1px solid var(--border);
+}
+
+.trust-item:last-child{
+    border-right:none;
+}
+
+.trust-icon{
+    width:48px;
+    height:48px;
+    border-radius:12px;
+    background:#edf7ff;
+    display:grid;
+    place-items:center;
+    color:var(--blue);
+    font-size:21px;
+}
+
+.trust-item h3{
+    font-size:14px;
+    color:var(--navy);
+    margin-bottom:4px;
+}
+
+.trust-item p{
+    color:var(--muted);
+    font-size:12px;
+}
+
+/* ======================
+   COMMON
+====================== */
+
+.section{
+    padding:95px 0;
+}
+
+.bg-light{
+    background:var(--light);
+}
+
+.section-heading{
+    text-align:center;
+    max-width:700px;
+    margin:0 auto 50px;
+}
+
+.small-title{
+    color:var(--blue);
+    text-transform:uppercase;
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:2px;
+    margin-bottom:11px;
+}
+
+.section-heading h2{
+    font-family:"Manrope",sans-serif;
+    font-size:44px;
+    line-height:1.2;
+    color:var(--navy);
+    letter-spacing:-1.5px;
+    margin-bottom:14px;
+}
+
+.section-heading p{
+    color:var(--muted);
+    line-height:1.8;
+}
+
+/* ======================
+   SERVICES
+====================== */
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.service-card{
+    background:#fff;
+    border:1px solid var(--border);
+    border-radius:14px;
+    padding:30px;
+    transition:.25s;
+}
+
+.service-card:hover{
+    transform:translateY(-6px);
+    border-color:#b9d9ff;
+    box-shadow:0 16px 35px rgba(31,88,145,.08);
+}
+
+.service-icon{
+    width:58px;
+    height:58px;
+    border-radius:14px;
+    background:#eaf5ff;
+    color:var(--blue);
+    display:grid;
+    place-items:center;
+    font-size:27px;
+    margin-bottom:20px;
+}
+
+.service-card h3{
+    font-family:"Manrope",sans-serif;
+    color:var(--navy);
+    font-size:20px;
+    margin-bottom:10px;
+}
+
+.service-card p{
+    color:var(--muted);
+    line-height:1.75;
+    font-size:13px;
+    margin-bottom:18px;
+}
+
+.service-card a{
+    color:var(--blue);
+    font-weight:800;
+    font-size:13px;
+}
+
+/* ======================
+   ABOUT
+====================== */
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+
+.about-image{
+    position:relative;
+    padding-right:45px;
+    padding-bottom:45px;
+}
+
+.about-image > img{
+    height:560px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.about-small{
+    position:absolute;
+    width:230px;
+    height:190px;
+    right:0;
+    bottom:0;
+    object-fit:cover;
+    border:8px solid #fff;
+    border-radius:12px;
+}
+
+.experience-badge{
+    position:absolute;
+    left:-20px;
+    bottom:55px;
+    background:var(--blue);
+    color:#fff;
+    padding:22px;
+    border-radius:11px;
+    box-shadow:0 15px 35px rgba(15,124,255,.25);
+}
+
+.experience-badge strong{
+    display:block;
+    font-family:"Manrope",sans-serif;
+    font-size:30px;
+}
+
+.experience-badge span{
+    font-size:11px;
+    color:#dceaff;
+}
+
+.about-content h2{
+    font-family:"Manrope",sans-serif;
+    color:var(--navy);
+    font-size:44px;
+    line-height:1.2;
+    margin-bottom:20px;
+    letter-spacing:-1.5px;
+}
+
+.about-content > p{
+    color:var(--muted);
+    line-height:1.85;
+    margin-bottom:18px;
+}
+
+.check-list{
+    list-style:none;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:13px;
+    margin:25px 0 30px;
+}
+
+.check-list li{
+    font-size:13px;
+    font-weight:600;
+}
+
+.check-list li:before{
+    content:"✓";
+    width:22px;
+    height:22px;
+    border-radius:50%;
+    background:#e8f8f3;
+    color:var(--green);
+    display:inline-grid;
+    place-items:center;
+    margin-right:8px;
+}
+
+/* ======================
+   REPAIR PROCESS
+====================== */
+
+.process-section{
+    background:var(--navy);
+    color:#fff;
+}
+
+.process-section .section-heading h2{
+    color:#fff;
+}
+
+.process-section .section-heading p{
+    color:#aebbd0;
+}
+
+.process-section .small-title{
+    color:#78d7ef;
+}
+
+.process-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.process-card{
+    text-align:center;
+    padding:25px;
+}
+
+.process-number{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    background:#19385e;
+    border:1px solid #31557d;
+    color:#7ddbef;
+    display:grid;
+    place-items:center;
+    margin:0 auto 20px;
+    font-weight:800;
+    font-size:19px;
+}
+
+.process-card h3{
+    margin-bottom:8px;
+    font-size:16px;
+}
+
+.process-card p{
+    color:#9faec2;
+    font-size:12px;
+    line-height:1.7;
+}
+
+/* ======================
+   PRICING
+====================== */
+
+.pricing-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.price-card{
+    background:#fff;
+    border:1px solid var(--border);
+    border-radius:14px;
+    padding:31px;
+}
+
+.price-card.featured{
+    border:2px solid var(--blue);
+    transform:translateY(-7px);
+}
+
+.price-card h3{
+    color:var(--navy);
+    font-family:"Manrope",sans-serif;
+    font-size:22px;
+    margin-bottom:8px;
+}
+
+.price-card p{
+    color:var(--muted);
+    font-size:13px;
+    line-height:1.7;
+}
+
+.price{
+    margin:22px 0;
+    color:var(--blue);
+    font-family:"Manrope",sans-serif;
+}
+
+.price strong{
+    font-size:36px;
+}
+
+.price span{
+    color:#8c97a5;
+    font-size:12px;
+}
+
+.price-card ul{
+    list-style:none;
+    margin-bottom:25px;
+}
+
+.price-card li{
+    padding:9px 0;
+    color:#536171;
+    font-size:13px;
+    border-bottom:1px solid #edf1f5;
+}
+
+.price-card li:before{
+    content:"✓";
+    color:var(--green);
+    margin-right:8px;
+    font-weight:800;
+}
+
+/* ======================
+   MAINTENANCE CTA
+====================== */
+
+.maintenance{
+    background:
+        linear-gradient(90deg,rgba(15,40,71,.94),rgba(15,40,71,.65)),
+        url("https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1600&q=85")
+        center/cover;
+    color:#fff;
+    padding:80px 0;
+}
+
+.maintenance-content{
+    max-width:680px;
+}
+
+.maintenance h2{
+    font-family:"Manrope",sans-serif;
+    font-size:43px;
+    line-height:1.2;
+    margin-bottom:14px;
+}
+
+.maintenance p{
+    color:#c8d7e7;
+    line-height:1.8;
+    margin-bottom:28px;
+}
+
+/* ======================
+   WHY US
+====================== */
+
+.why-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.why-card{
+    background:#fff;
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:28px;
+    text-align:center;
+}
+
+.why-card div{
+    font-size:34px;
+    margin-bottom:15px;
+}
+
+.why-card h3{
+    color:var(--navy);
+    font-size:17px;
+    margin-bottom:8px;
+}
+
+.why-card p{
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.7;
+}
+
+/* ======================
+   REVIEWS
+====================== */
+
+.reviews-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.review-card{
+    border:1px solid var(--border);
+    padding:30px;
+    border-radius:12px;
+    background:#fff;
+}
+
+.review-stars{
+    color:#f3a531;
+    margin-bottom:15px;
+}
+
+.review-card > p{
+    color:#5f6d7d;
+    font-size:14px;
+    line-height:1.8;
+    margin-bottom:22px;
+}
+
+.customer{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.customer img{
+    width:48px;
+    height:48px;
+    object-fit:cover;
+    border-radius:50%;
+}
+
+.customer strong{
+    display:block;
+    color:var(--navy);
+    font-size:13px;
+}
+
+.customer span{
+    color:#8f9aa8;
+    font-size:11px;
+}
+
+/* ======================
+   CONTACT
+====================== */
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:.8fr 1.2fr;
+    gap:55px;
+}
+
+.contact-info{
+    background:var(--navy);
+    color:#fff;
+    padding:45px;
+    border-radius:14px;
+}
+
+.contact-info .small-title{
+    color:#79dff2;
+}
+
+.contact-info h2{
+    font-family:"Manrope",sans-serif;
+    font-size:36px;
+    margin-bottom:14px;
+}
+
+.contact-info > p{
+    color:#aebbd0;
+    line-height:1.8;
+    font-size:13px;
+    margin-bottom:30px;
+}
+
+.contact-item{
+    padding:17px 0;
+    border-top:1px solid rgba(255,255,255,.1);
+}
+
+.contact-item strong{
+    display:block;
+    margin-bottom:5px;
+    font-size:12px;
+}
+
+.contact-item span{
+    color:#aebbd0;
+    font-size:13px;
+    line-height:1.7;
+}
+
+.contact-form{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+    align-content:start;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea{
+    width:100%;
+    padding:15px;
+    border:1px solid var(--border);
+    border-radius:7px;
+    background:#fafbfd;
+    outline:none;
+}
+
+.contact-form textarea{
+    grid-column:span 2;
+    min-height:130px;
+    resize:vertical;
+}
+
+.contact-form button{
+    grid-column:span 2;
+}
+
+/* ======================
+   FOOTER
+====================== */
+
+footer{
+    background:#08182c;
+    color:#fff;
+    padding:70px 0 25px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1.7fr 1fr 1fr 1.2fr;
+    gap:45px;
+}
+
+.footer-logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-family:"Manrope",sans-serif;
+    font-size:23px;
+    font-weight:800;
+    margin-bottom:16px;
+}
+
+.footer-logo span{
+    color:#70d8ee;
+}
+
+footer p,
+footer a{
+    color:#93a3b7;
+    font-size:13px;
+    line-height:1.9;
+}
+
+footer h4{
+    margin-bottom:17px;
+    font-size:14px;
+}
+
+footer ul{
+    list-style:none;
+}
+
+footer li{
+    margin-bottom:8px;
+}
+
+footer a:hover{
+    color:#fff;
+}
+
+.footer-bottom{
+    border-top:1px solid #20334d;
+    margin-top:45px;
+    padding-top:22px;
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+    color:#6d7e93;
+    font-size:11px;
+}
+
+/* ======================
+   RESPONSIVE
+====================== */
+
+@media(max-width:1000px){
+
+    .menu,
+    .phone{
+        display:none;
+    }
+
+    .hero-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero-content{
+        padding-bottom:25px;
+    }
+
+    .hero-visual{
+        max-width:650px;
+        margin:auto;
+    }
+
+    .booking-box{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .booking-box button{
+        grid-column:span 2;
+    }
+
+    .trust-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .services-grid,
+    .pricing-grid,
+    .reviews-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .about-grid,
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .process-grid,
+    .why-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media(max-width:650px){
+
+    .container{
+        width:min(100% - 24px,1200px);
+    }
+
+    .topbar-inner{
+        justify-content:center;
+        text-align:center;
+    }
+
+    .topbar-inner span:last-child{
+        display:none;
+    }
+
+    .navbar{
+        min-height:70px;
+    }
+
+    .logo{
+        font-size:20px;
+    }
+
+    .nav-actions .btn{
+        padding:11px 13px;
+        font-size:12px;
+    }
+
+    .hero h1{
+        font-size:44px;
+        letter-spacing:-1.5px;
+    }
+
+    .hero-content{
+        padding-top:60px;
+    }
+
+    .hero-visual img{
+        height:430px;
+    }
+
+    .emergency-card{
+        left:10px;
+        top:25px;
+    }
+
+    .rating-card{
+        right:10px;
+    }
+
+    .booking-wrap{
+        margin-top:-30px;
+    }
+
+    .booking-box{
+        grid-template-columns:1fr;
+    }
+
+    .booking-box button{
+        grid-column:auto;
+    }
+
+    .trust-grid,
+    .services-grid,
+    .pricing-grid,
+    .process-grid,
+    .why-grid,
+    .reviews-grid,
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+    .trust-item{
+        border-right:none;
+        border-bottom:1px solid var(--border);
+    }
+
+    .section{
+        padding:70px 0;
+    }
+
+    .section-heading h2{
+        font-size:35px;
+    }
+
+    .about-image{
+        padding-right:25px;
+    }
+
+    .about-image > img{
+        height:450px;
+    }
+
+    .about-small{
+        width:180px;
+        height:145px;
+    }
+
+    .experience-badge{
+        left:10px;
+    }
+
+    .about-content h2{
+        font-size:36px;
+    }
+
+    .check-list{
+        grid-template-columns:1fr;
+    }
+
+    .price-card.featured{
+        transform:none;
+    }
+
+    .maintenance{
+        padding:60px 0;
+    }
+
+    .maintenance h2{
+        font-size:35px;
+    }
+
+    .contact-info{
+        padding:35px 25px;
+    }
+
+    .contact-form{
+        grid-template-columns:1fr;
+    }
+
+    .contact-form textarea,
+    .contact-form button{
+        grid-column:auto;
+    }
+
+    .footer-bottom{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+    <div class="container topbar-inner">
+        <span>24/7 Emergency AC Repair · Same-Day Service Available</span>
+        <span>Call Now: <strong>+1 (555) 630-8890</strong></span>
+    </div>
+</div>
+
+
+<!-- HEADER -->
+
+<header>
+    <div class="container navbar">
+
+        <a href="#" class="logo">
+            <div class="logo-mark">❄</div>
+            CoolAir<span>Pro</span>
+        </a>
+
+        <ul class="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#installation">Installation</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <a href="tel:+15556308890" class="phone">+1 555 630 8890</a>
+            <a href="#contact" class="btn btn-blue">Book Service</a>
+        </div>
+
+    </div>
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="container hero-grid">
+
+        <div class="hero-content">
+
+            <div class="hero-badge">
+                <span></span>
+                Trusted AC Repair & Installation Experts
+            </div>
+
+            <h1>
+                Stay cool with fast,
+                <span>reliable AC service.</span>
+            </h1>
+
+            <p>
+                Professional air conditioner repair, installation, maintenance,
+                gas charging, cleaning, and emergency cooling service for homes,
+                offices, apartments, and commercial spaces.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-blue">Book AC Service</a>
+                <a href="#installation" class="btn btn-outline">Get Installation Quote</a>
+            </div>
+
+            <div class="hero-points">
+
+                <div class="hero-point">
+                    <span>✓</span>
+                    Certified technicians
+                </div>
+
+                <div class="hero-point">
+                    <span>⚡</span>
+                    Same-day service
+                </div>
+
+                <div class="hero-point">
+                    <span>🛡</span>
+                    Service warranty
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-visual">
+
+            <img
+                src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1000&q=85"
+                alt="AC repair technician">
+
+            <div class="float-card emergency-card">
+
+                <div class="emergency-icon">24</div>
+
+                <div>
+                    <strong>24/7 Emergency Service</strong>
+                    <span>Fast response when cooling fails</span>
+                </div>
+
+            </div>
+
+            <div class="float-card rating-card">
+                <div class="stars">★★★★★</div>
+                <strong>4.9 Customer Rating</strong>
+                <span>Based on 2,400+ service calls</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUICK BOOKING -->
+
+<div class="booking-wrap">
+
+    <div class="container">
+
+        <form class="booking-box">
+
+            <div class="field">
+                <label>Select Service</label>
+
+                <select required>
+                    <option value="">Choose Service</option>
+                    <option>AC Repair</option>
+                    <option>AC Installation</option>
+                    <option>AC Maintenance</option>
+                    <option>Gas Charging</option>
+                    <option>AC Cleaning</option>
+                    <option>Emergency Service</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Your Location</label>
+                <input type="text" placeholder="Enter city or ZIP code">
+            </div>
+
+            <div class="field">
+                <label>Preferred Date</label>
+                <input type="date">
+            </div>
+
+            <button type="submit" class="btn btn-blue">
+                Check Availability
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- TRUST -->
+
+<section class="trust">
+
+    <div class="container trust-grid">
+
+        <div class="trust-item">
+            <div class="trust-icon">🧑‍🔧</div>
+            <div>
+                <h3>Certified Technicians</h3>
+                <p>Trained HVAC professionals</p>
+            </div>
+        </div>
+
+        <div class="trust-item">
+            <div class="trust-icon">⚡</div>
+            <div>
+                <h3>Same-Day Service</h3>
+                <p>Quick repair appointments</p>
+            </div>
+        </div>
+
+        <div class="trust-item">
+            <div class="trust-icon">💵</div>
+            <div>
+                <h3>Upfront Pricing</h3>
+                <p>No hidden service charges</p>
+            </div>
+        </div>
+
+        <div class="trust-item">
+            <div class="trust-icon">🛡</div>
+            <div>
+                <h3>Guaranteed Work</h3>
+                <p>Warranty-backed service</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section class="section bg-light" id="services">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="small-title">Our Services</div>
+
+            <h2>
+                Complete air conditioning solutions.
+            </h2>
+
+            <p>
+                From minor cooling issues to complete system replacement,
+                our technicians handle residential and commercial AC systems.
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+
+            <div class="service-card">
+
+                <div class="service-icon">🔧</div>
+
+                <h3>AC Repair</h3>
+
+                <p>
+                    Diagnosis and repair for weak cooling, unusual noise,
+                    water leakage, electrical issues, and compressor problems.
+                </p>
+
+                <a href="#">Book Repair →</a>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">❄</div>
+
+                <h3>AC Installation</h3>
+
+                <p>
+                    Professional split, central, and window AC installation
+                    with proper mounting, piping, and system testing.
+                </p>
+
+                <a href="#">Get Quote →</a>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">🧼</div>
+
+                <h3>AC Cleaning</h3>
+
+                <p>
+                    Deep cleaning of filters, coils, drain lines,
+                    outdoor units, and indoor cooling components.
+                </p>
+
+                <a href="#">Book Cleaning →</a>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">💨</div>
+
+                <h3>Gas Charging</h3>
+
+                <p>
+                    Refrigerant pressure inspection, leak check,
+                    gas refill, and cooling performance testing.
+                </p>
+
+                <a href="#">Schedule Service →</a>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">🛠</div>
+
+                <h3>Annual Maintenance</h3>
+
+                <p>
+                    Preventive maintenance plans to improve performance,
+                    reduce breakdowns, and extend system life.
+                </p>
+
+                <a href="#">View Plans →</a>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">🚨</div>
+
+                <h3>Emergency AC Service</h3>
+
+                <p>
+                    Fast troubleshooting for sudden cooling failure,
+                    electrical problems, frozen coils, and urgent repairs.
+                </p>
+
+                <a href="#">Call Technician →</a>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="section" id="installation">
+
+    <div class="container about-grid">
+
+
+        <div class="about-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=85"
+                alt="HVAC technician">
+
+            <img
+                class="about-small"
+                src="https://images.unsplash.com/photo-1631545806609-3c7e27061e77?auto=format&fit=crop&w=600&q=85"
+                alt="Air conditioning unit">
+
+            <div class="experience-badge">
+                <strong>15+</strong>
+                <span>Years HVAC Experience</span>
+            </div>
+
+        </div>
+
+
+        <div class="about-content">
+
+            <div class="small-title">
+                AC Installation Experts
+            </div>
+
+            <h2>
+                Efficient cooling starts with proper installation.
+            </h2>
+
+            <p>
+                An AC system only performs as well as it is installed.
+                Our technicians inspect room size, electrical supply,
+                airflow, drainage, piping, and unit placement before installation.
+            </p>
+
+            <p>
+                Whether you are replacing an old system or installing
+                AC in a new property, we help you choose a practical cooling
+                solution for comfort and efficiency.
+            </p>
+
+
+            <ul class="check-list">
+                <li>Split AC installation</li>
+                <li>Central AC systems</li>
+                <li>Window AC fitting</li>
+                <li>Commercial HVAC setup</li>
+                <li>Old AC replacement</li>
+                <li>System performance testing</li>
+            </ul>
+
+
+            <a href="#contact" class="btn btn-blue">
+                Request Installation Quote
+            </a>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- PROCESS -->
+
+<section class="section process-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="small-title">
+                Simple Service Process
+            </div>
+
+            <h2>
+                AC service without the hassle.
+            </h2>
+
+            <p>
+                From booking to final testing, our process is designed
+                to make AC repair and installation easy.
+            </p>
+
+        </div>
+
+
+        <div class="process-grid">
+
+            <div class="process-card">
+                <div class="process-number">01</div>
+                <h3>Book Service</h3>
+                <p>Select your service and preferred appointment time.</p>
+            </div>
+
+            <div class="process-card">
+                <div class="process-number">02</div>
+                <h3>Technician Visit</h3>
+                <p>Our technician inspects your AC and identifies the issue.</p>
+            </div>
+
+            <div class="process-card">
+                <div class="process-number">03</div>
+                <h3>Repair or Install</h3>
+                <p>Work begins after explaining the recommended solution.</p>
+            </div>
+
+            <div class="process-card">
+                <div class="process-number">04</div>
+                <h3>Final Testing</h3>
+                <p>Cooling, airflow, drainage, and system operation are tested.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PRICING -->
+
+<section class="section bg-light" id="pricing">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="small-title">
+                Service Pricing
+            </div>
+
+            <h2>
+                Simple, transparent AC service plans.
+            </h2>
+
+            <p>
+                Example pricing for common services. Final cost may depend
+                on equipment type, parts, system condition, and installation requirements.
+            </p>
+
+        </div>
+
+
+        <div class="pricing-grid">
+
+            <div class="price-card">
+
+                <h3>AC Inspection</h3>
+
+                <p>
+                    Best for troubleshooting cooling problems and identifying faults.
+                </p>
+
+                <div class="price">
+                    <strong>$49</strong>
+                    <span>starting price</span>
+                </div>
+
+                <ul>
+                    <li>System inspection</li>
+                    <li>Cooling performance test</li>
+                    <li>Electrical check</li>
+                    <li>Repair recommendation</li>
+                </ul>
+
+                <a href="#contact" class="btn btn-dark">
+                    Book Inspection
+                </a>
+
+            </div>
+
+
+            <div class="price-card featured">
+
+                <h3>AC Maintenance</h3>
+
+                <p>
+                    Complete cleaning and maintenance for better cooling performance.
+                </p>
+
+                <div class="price">
+                    <strong>$99</strong>
+                    <span>starting price</span>
+                </div>
+
+                <ul>
+                    <li>Filter cleaning</li>
+                    <li>Coil inspection</li>
+                    <li>Drain line cleaning</li>
+                    <li>Cooling check</li>
+                    <li>Basic electrical inspection</li>
+                </ul>
+
+                <a href="#contact" class="btn btn-blue">
+                    Book Maintenance
+                </a>
+
+            </div>
+
+
+            <div class="price-card">
+
+                <h3>Installation</h3>
+
+                <p>
+                    Professional AC installation for home and commercial systems.
+                </p>
+
+                <div class="price">
+                    <strong>Custom</strong>
+                </div>
+
+                <ul>
+                    <li>Site inspection</li>
+                    <li>Unit installation</li>
+                    <li>Piping & drain setup</li>
+                    <li>Electrical connection</li>
+                    <li>Final performance test</li>
+                </ul>
+
+                <a href="#contact" class="btn btn-dark">
+                    Request Quote
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MAINTENANCE CTA -->
+
+<section class="maintenance">
+
+    <div class="container">
+
+        <div class="maintenance-content">
+
+            <div class="small-title" style="color:#76dcf1;">
+                Preventive Maintenance
+            </div>
+
+            <h2>
+                Don't wait for your AC to stop working.
+            </h2>
+
+            <p>
+                Regular AC servicing can help maintain cooling performance,
+                identify developing issues, and reduce the risk of unexpected breakdowns.
+            </p>
+
+            <a href="#contact" class="btn btn-blue">
+                Schedule AC Maintenance
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WHY CHOOSE -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="small-title">
+                Why CoolAir Pro
+            </div>
+
+            <h2>
+                Reliable service from experienced technicians.
+            </h2>
+
+        </div>
+
+
+        <div class="why-grid">
+
+            <div class="why-card">
+                <div>🧑‍🔧</div>
+                <h3>Experienced Technicians</h3>
+                <p>Skilled professionals for repair, maintenance, and installation.</p>
+            </div>
+
+            <div class="why-card">
+                <div>⏱</div>
+                <h3>Fast Appointments</h3>
+                <p>Same-day appointments available for many service requests.</p>
+            </div>
+
+            <div class="why-card">
+                <div>💳</div>
+                <h3>Transparent Pricing</h3>
+                <p>Clear estimates before major repair or installation work.</p>
+            </div>
+
+            <div class="why-card">
+                <div>✅</div>
+                <h3>Service Warranty</h3>
+                <p>Quality-focused workmanship backed by service support.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- REVIEWS -->
+
+<section class="section bg-light" id="reviews">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="small-title">
+                Customer Reviews
+            </div>
+
+            <h2>
+                Trusted for home and business AC service.
+            </h2>
+
+        </div>
+
+
+        <div class="reviews-grid">
+
+            <article class="review-card">
+
+                <div class="review-stars">★★★★★</div>
+
+                <p>
+                    “Our AC stopped cooling in the afternoon and the technician
+                    arrived the same day. The issue was explained clearly and fixed quickly.”
+                </p>
+
+                <div class="customer">
+                    <img
+                        src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80"
+                        alt="Customer">
+
+                    <div>
+                        <strong>Michael Adams</strong>
+                        <span>AC Repair Customer</span>
+                    </div>
+                </div>
+
+            </article>
+
+
+            <article class="review-card">
+
+                <div class="review-stars">★★★★★</div>
+
+                <p>
+                    “Very professional installation. They suggested the best location
+                    for the unit, completed the piping neatly, and tested everything.”
+                </p>
+
+                <div class="customer">
+                    <img
+                        src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80"
+                        alt="Customer">
+
+                    <div>
+                        <strong>Laura Wilson</strong>
+                        <span>Installation Customer</span>
+                    </div>
+                </div>
+
+            </article>
+
+
+            <article class="review-card">
+
+                <div class="review-stars">★★★★★</div>
+
+                <p>
+                    “We use them for our office AC maintenance. Scheduling is easy
+                    and the team is always professional and responsive.”
+                </p>
+
+                <div class="customer">
+                    <img
+                        src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=150&q=80"
+                        alt="Customer">
+
+                    <div>
+                        <strong>Daniel Brooks</strong>
+                        <span>Commercial Client</span>
+                    </div>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT / BOOKING -->
+
+<section class="section" id="contact">
+
+    <div class="container contact-grid">
+
+        <div class="contact-info">
+
+            <div class="small-title">
+                Book AC Service
+            </div>
+
+            <h2>
+                Need an AC technician?
+            </h2>
+
+            <p>
+                Share your AC problem or installation requirement.
+                Our team will contact you to confirm availability and service details.
+            </p>
+
+            <div class="contact-item">
+                <strong>Emergency Service</strong>
+                <span>+1 (555) 630-8890</span>
+            </div>
+
+            <div class="contact-item">
+                <strong>Email</strong>
+                <span>service@coolairpro.com</span>
+            </div>
+
+            <div class="contact-item">
+                <strong>Service Hours</strong>
+                <span>
+                    Monday – Saturday: 7:00 AM – 9:00 PM<br>
+                    Emergency support available 24/7
+                </span>
+            </div>
+
+            <div class="contact-item">
+                <strong>Service Area</strong>
+                <span>Residential and commercial properties across the metro area.</span>
+            </div>
+
+        </div>
+
+
+        <form class="contact-form">
+
+            <input type="text" placeholder="Full Name" required>
+
+            <input type="tel" placeholder="Phone Number" required>
+
+            <input type="email" placeholder="Email Address">
+
+            <select required>
+                <option value="">Select Service</option>
+                <option>AC Repair</option>
+                <option>AC Installation</option>
+                <option>AC Cleaning</option>
+                <option>Gas Charging</option>
+                <option>Annual Maintenance</option>
+                <option>Emergency Service</option>
+            </select>
+
+            <select>
+                <option value="">AC Type</option>
+                <option>Split AC</option>
+                <option>Central AC</option>
+                <option>Window AC</option>
+                <option>Commercial HVAC</option>
+                <option>Not Sure</option>
+            </select>
+
+            <input type="date">
+
+            <input
+                type="text"
+                placeholder="Service Address"
+                style="grid-column:span 2;">
+
+            <textarea
+                placeholder="Describe the AC problem or installation requirement"></textarea>
+
+            <button type="submit" class="btn btn-blue">
+                Request Service
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+
+                <div class="footer-logo">
+                    <div class="logo-mark">❄</div>
+                    CoolAir<span>Pro</span>
+                </div>
+
+                <p>
+                    Professional air conditioning repair, installation,
+                    cleaning, maintenance, refrigerant service, and emergency
+                    cooling solutions for homes and businesses.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h4>Services</h4>
+
+                <ul>
+                    <li><a href="#">AC Repair</a></li>
+                    <li><a href="#">AC Installation</a></li>
+                    <li><a href="#">AC Cleaning</a></li>
+                    <li><a href="#">Gas Charging</a></li>
+                    <li><a href="#">Maintenance</a></li>
+                </ul>
+
+            </div>
+
+
+            <div>
+
+                <h4>Company</h4>
+
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Service Areas</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Reviews</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+
+            </div>
+
+
+            <div>
+
+                <h4>Contact</h4>
+
+                <p>
+                    +1 (555) 630-8890<br>
+                    service@coolairpro.com
+                </p>
+
+                <p>
+                    280 Cooling Avenue<br>
+                    Dallas, TX 75201
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 CoolAir Pro. All Rights Reserved.
+            </span>
+
+            <span>
+                Privacy Policy · Terms · Service Warranty
+            </span>
+
+        </div>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
